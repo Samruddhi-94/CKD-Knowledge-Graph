@@ -1,0 +1,13 @@
+scenario_id,realism,guideline_aligned,coherent,seen_in_practice,missing,incorrect,gp_recommendations
+S1,5,Y,Y,Sometimes,BP needs better control,None,Add BP control as key priority; consider removing K+ from scenario
+S2,5,Y,Y,Sometimes,None,None,Consider removing K+; multimorbidity makes this a complex but realistic scenario
+S3,5,Y,Y,Not specified,None,None,Good practice model; consider removing K+; flex eGFR to 44 to test SGLT2i eligibility decision
+S4,3,Y,Y,Rarely,Need to confirm if eGFR decline is acute (possible AKI) or chronic,None,Clarify acute vs chronic before assuming CKD progression
+S5,4,Y,Y,Rarely,None,None,Consider removing K+; strong CV risk case
+S6,4,Y,Y,Sometimes,None,None,Cystatin C not widely available across UK — note as system limitation
+S7,5,Y,Y,Often,None,None,Good representation of over-diagnosis risk in elderly
+S8,3,Y,Y,Rarely,None,None,Good rare edge case for CDSS
+S9,5,Y,Y,Often,None,None,Common issue; eGFR threshold 60 — define CKD if <60 on 2 occasions 3 months apart
+S10,4,Y,Y,Sometimes,None,None,Nephrology decision — phosphate binders not in primary care
+S11,4,Y,Y,Sometimes,None,None,K+ life-threatening — stop ACEi short-term; urgent nephrology
+S12,4,Y,Y,Rarely,None,None,Nephrology advice needed to distinguish SGLT2i dip from true progression

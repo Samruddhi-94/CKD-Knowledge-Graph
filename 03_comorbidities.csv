@@ -1,0 +1,33 @@
+scenario_id,comorbidity
+S1,T2DM (7yr)
+S1,Hypertension
+S1,Obesity (BMI 31.2)
+S2,T2DM (16yr)
+S2,Ischaemic Heart Disease (MI 2020)
+S2,Heart Failure (reduced EF)
+S2,Osteoarthritis
+S2,Depression
+S3,Hypertension (since 2018)
+S3,Osteoporosis
+S4,T2DM (11yr)
+S4,Hypertension
+S4,Hyperlipidaemia
+S4,Peripheral neuropathy
+S5,T2DM (4yr)
+S5,Obesity (BMI 33.6)
+S5,Undiagnosed Hypertension
+S5,Active smoker
+S6,Sarcopenia
+S6,Hypertension
+S6,Osteoporosis
+S6,"Frailty (housebound, BMI 18.9)"
+S7,Hypertension (well-controlled)
+S8,"Left nephrectomy (kidney donor, 3yr ago)"
+S9,T2DM
+S9,Hypertension
+S9,Overweight (BMI 28.1)
+S10,Hypertension
+S10,Hyperlipidaemia
+S11,T2DM
+S11,Hypertension
+S12,T2DM

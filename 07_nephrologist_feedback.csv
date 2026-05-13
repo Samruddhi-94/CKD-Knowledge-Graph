@@ -1,0 +1,21 @@
+scenario_id,cell_ref,feedback_topic,feedback_type,nephrologist_comment
+S1,B2,Scenario Description,Terminology Concern,"Caution with use of 'early' CKD — means different things to different clinicians. Clarify: this means CKD G3, not CKD G1-G2."
+S1,I2,Management — KFRE Use,Guideline Clarification,"KFRE is only valid from G3 onwards. If 'early' is interpreted as G1-G2 by diabetic clinicians, KFRE would be incorrectly applied. uACR is missed a lot in diabetes — clarify the staging."
+S1,M2,Seen in Practice Rating,Rating Correction,"I'd say Often, not Sometimes — missed ACR in diabetic CKD is a very common gap."
+S1,N2,Missing Elements — BP,Guideline Conflict Flag,This is an area where guidelines conflict: NICE NG203 says 140/90; diabetes+CKD says 130/80; UKKA guideline for CKD with proteinuria says 125/75.
+S1,P2,K+ Relevance,Clinical Addition,"K+ would be relevant if adding SGLT2 inhibitors or more importantly Finerenone, which can raise potassium."
+S2,I3,Management — Interim Treatment,Clinical Addition,"Depending on patient preference and performance status — could add Dapagliflozin and Finerenone in the interim, as likely 3 months before nephrologist appointment. Also improve BP. Per UKKA: give iron (Ferritin >100, TSAT >20 with oral iron), dietitian for phosphate, check Vitamin D, ask about smoking, refer to talking therapies for depression."
+S2,M3,Seen in Practice Rating,Rating Correction,Not sure whose practice — I see this regularly.
+S2,P3,K+ Relevance,Clinical Addition,Some of the therapeutics need a baseline potassium result — relevant baseline for Finerenone initiation.
+S3,M4,Scenario Complexity,Enhancement Suggestion,"Commonly seen but not a very challenging scenario. Could flex eGFR to 44, where patient would be eligible for Dapagliflozin — often/usually not realised and addressed despite being in NICE guidelines."
+S4,I5,Management — Referral Criteria,Validation + Addition,"Meets both KFRE and progression criteria for referral. Also needs a renal ultrasound — male patient, ?prostate and obstruction."
+S4,N5,AKI vs CKD Distinction,Validation,Agree — would clarify the timing so it is clear it is not an AKI.
+S6,J2,Seen in Practice,Rating Correction + Context,"This happens daily — primary care tends to ignore as it is seen as normal, and the results reviewer may not know the patient. It comes up when they get unintended medication side effects where kidney dysfunction was not appreciated."
+S6,K2,Cystatin C Availability,Guideline Clarification,Cystatin C was taken out of guidelines and added into research because it is a postcode lottery — there are ongoing debates about whether it is better for all patients.
+S6,L2,Management — Additional Options,Clinical Addition,"Agreed on referral, but could also do BP optimisation, add/switch to Ramipril, and ACR 34 makes this patient eligible for Dapagliflozin."
+S7,L3,Management — Coding and CV Risk,Clinical Addition,Should be coded as CKD and offered cardiovascular risk management with statin and ACEi as high CVD risk. Not eligible for SGLT2i.
+S8,H4,Donor Management Protocol,Guideline Clarification,These people are offered annual review in the nephrology service already as part of the agreement for donating.
+S9,K5,eGFR Measurement Consistency,Clinical Addition,"Agreed — causes a lot of confusion and anxiety. Ensure readings are from the same lab and same eGFR calculation (CKD-EPI not MDRD — MDRD went out of date in the 1990s). Also check hydration. Given diabetes and hypertension: eligible for Ramipril, Dapagliflozin, and statin."
+S10,L2,Statin Decision,Guideline Resolution,Start the statin — this is overthinking. CKD-MBD is a years-long process; good to get the basic CVD treatments in early and tweak later with nephrology.
+S11,J3,K+ Management Strategy,Clinical Addition,"Start Lokelma (potassium binder) in collaboration with nephrology, especially as patient also needs Finerenone which can also raise K+."
+S12,H4,SGLT2i Dip vs True Progression,Clinical Resolution — Critical,This is TRUE PROGRESSION — haemodynamic dip does not persist beyond approximately 4-6 weeks. Patient also needs Finerenone. Keep in scenario but seek nephrology support.

@@ -1,0 +1,39 @@
+scenario_id,drug_name,dose,frequency,drug_class
+S1,Metformin,1000mg,BD,Biguanide (antidiabetic)
+S1,Gliclazide,80mg,OD,Sulfonylurea (antidiabetic)
+S1,Ramipril,10mg,OD,ACE inhibitor (antihypertensive/nephroprotective)
+S1,Amlodipine,5mg,OD,Calcium channel blocker (antihypertensive)
+S1,Atorvastatin,20mg,ON,Statin (lipid-lowering)
+S2,Metformin,500mg,BD,Biguanide (antidiabetic)
+S2,Linagliptin,5mg,OD,DPP-4 inhibitor (antidiabetic)
+S2,Ramipril,10mg,OD,ACE inhibitor (antihypertensive/nephroprotective)
+S2,Bisoprolol,5mg,OD,Beta-blocker (antihypertensive/HF)
+S2,Furosemide,40mg,OD,Loop diuretic
+S2,Atorvastatin,80mg,OD,Statin (lipid-lowering)
+S2,Allopurinol,100mg,OD,Xanthine oxidase inhibitor (gout)
+S2,Sertraline,50mg,OD,SSRI (antidepressant)
+S3,Ramipril,5mg,OD,ACE inhibitor (antihypertensive/nephroprotective)
+S3,Amlodipine,5mg,OD,Calcium channel blocker (antihypertensive)
+S3,Atorvastatin,20mg,ON,Statin (lipid-lowering)
+S3,Alendronate,70mg,weekly,Bisphosphonate (osteoporosis)
+S3,Calcium/Vit,D,supplement,Mineral supplement
+S4,Metformin,1000mg,BD,Biguanide (antidiabetic)
+S4,Empagliflozin,10mg,OD,SGLT2 inhibitor (antidiabetic)
+S4,Losartan,100mg,OD,ARB (antihypertensive/nephroprotective)
+S4,Amlodipine,10mg,OD,Calcium channel blocker (antihypertensive)
+S4,Atorvastatin,40mg,ON,Statin (lipid-lowering)
+S4,Pregabalin,75mg,BD,Anticonvulsant/neuropathic pain
+S5,Metformin,500mg,BD,Biguanide (antidiabetic)
+S6,Amlodipine,5mg,OD,Calcium channel blocker (antihypertensive)
+S6,Alendronate,70mg,weekly,Bisphosphonate (osteoporosis)
+S7,—,—,—,No medications listed
+S8,—,—,—,No medications listed
+S9,—,—,—,No medications listed
+S10,Ramipril,5mg,OD,ACE inhibitor (antihypertensive/nephroprotective)
+S10,Amlodipine,5mg,OD,Calcium channel blocker (antihypertensive)
+S10,Atorvastatin,40mg,ON,Statin (lipid-lowering)
+S11,Ramipril,10mg,OD,ACE inhibitor (antihypertensive/nephroprotective)
+S11,Empagliflozin,10mg,OD,SGLT2 inhibitor (antidiabetic)
+S11,Amlodipine,10mg,OD,Calcium channel blocker (antihypertensive)
+S11,Atorvastatin,40mg,OD,Statin (lipid-lowering)
+S12,Empagliflozin,10mg,OD,SGLT2 inhibitor (antidiabetic)

@@ -1,0 +1,18 @@
+scenario_id,alert_type,alert_description,severity,guideline_source
+S1,Missing Test,ACR not performed — albuminuria status unknown,High,NICE NG203 / KDIGO 2024
+S1,Missing Medication,SGLT2i not initiated despite T2DM and CKD G3a,High,NICE NG203 / KDIGO 2024
+S1,BP Uncontrolled,BP 148/92 — target <130/80 (CKD+diabetes per UKKA); guideline conflict: NICE 140/90 vs UKKA 125/75 (with proteinuria),Moderate,NICE NG203 / UKKA
+S2,Nephrology Referral,KFRE 18.2% at 5yr — nephrology referral indicated,High,KDIGO 2024 / UKKA
+S2,Anaemia of CKD,"Hb 104, Ferritin 45, TSAT 16% — iron-deficiency anaemia in CKD; target Ferritin >100, TSAT >20 with oral iron",High,KDIGO 2012 Anaemia / UKKA
+S2,Hyperkalaemia Risk,K+ 5.1 on ACEi — monitor closely; relevant if adding Finerenone,Moderate,NICE NG203
+S4,Rapid eGFR Decline,eGFR loss 22 mL/min/yr (68→46 in 12 months) — meets KFRE + progression criteria for urgent referral,Critical,KDIGO 2024
+S4,AKI Assessment + Imaging,Acute drop may represent AKI; male patient needs renal ultrasound (?prostate/?obstruction),High,NICE AKI / Nephrologist recommendation
+S5,Severe Albuminuria,ACR 55 in young patient — high CV and renal risk; SGLT2i indicated,High,KDIGO 2024
+S5,BP Uncontrolled,BP 162/98 — antihypertensive initiation required urgently,High,NICE NG203
+S5,Poor Glycaemic Control,HbA1c 78 — medication optimisation needed,High,NICE NG28
+S6,eGFR Discordance,CKD-EPI eGFR 68 vs Cystatin C eGFR 41 — true function likely lower; ACR 34 makes eligible for Dapagliflozin,High,KDIGO 2024
+S7,Coding Gap,Patient must be coded as CKD and offered CV risk management (statin + ACEi); not eligible for SGLT2i at ACR 2.1,Moderate,NICE NG203 / Nephrologist recommendation
+S10,Guideline Tension,Statin indicated (KDIGO Lipids) but phosphate 1.8 signals CKD-MBD. Nephrologist: start statin — CKD-MBD is a years-long process,High,KDIGO 2023 Lipids / KDIGO 2017 CKD-MBD
+S11,Hyperkalaemia — Critical,K+ 5.7 on ACEi — life-threatening; stop ACEi short-term; start Lokelma (potassium binder) with nephrology collaboration; plan Finerenone,Critical,NICE NG203 / Nephrologist recommendation
+S11,Guideline Tension,ACEi renoprotective in A3 but unsafe with K+ 5.7 — requires Lokelma bridge and nephrology guidance,Critical,KDIGO 2024 / NICE NG203
+S12,True Progression Confirmed,"SGLT2i haemodynamic dip resolves in 4-6 weeks — 15 mL/min drop over 6 months is TRUE progression, not a dip. Nephrologist confirmed. Finerenone also needed.",Critical,KDIGO 2024 / Nephrologist confirmation
